@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Koncepcja redesignu — Schaumaplast Polska (wersja demonstracyjna)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Schaumaplast Polska, Łódź: kształtki, opakowania i izolacje z EPS (styropian), EPP, E-TPU i innych pianek cząsteczkowych. Od prototypu do serii.">
+<meta name="theme-color" content="#063B57">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="concept" role="note" data-i18n="concept"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a href="#top" class="hdr__logo" aria-label="Schaumaplast"><img src="img/logo-white.png" alt="Schaumaplast Group" class="logo-w"><img src="img/logo.png" alt="" class="logo-c"></a>
+    <nav class="hdr__nav" id="nav">
+      <a href="#process" data-i18n="nav.process"></a>
+      <a href="#foams" data-i18n="nav.foams"></a>
+      <a href="#industries" data-i18n="nav.industries"></a>
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="hdr__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="pl">PL</button><button data-lang="en">EN</button><button data-lang="de">DE</button>
+      </div>
+      <a href="#quote" class="btn btn--orange btn--sm hdr__cta" data-i18n="cta.quote"></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg"><img src="img/hero-foam.jpg" alt=""></div>
+  <canvas class="hero__3d" id="hero3d" aria-hidden="true"></canvas>
+  <div class="wrap hero__in">
+    <p class="kicker kicker--light" data-i18n="hero.kicker"></p>
+    <h1 class="hero__title" data-i18n-html="hero.title"></h1>
+    <p class="hero__text" data-i18n="hero.text"></p>
+    <div class="hero__btns">
+      <a href="#quote" class="btn btn--orange" data-i18n="cta.quote"></a>
+      <a href="#foams" class="btn btn--ghost" data-i18n="cta.pick"></a>
+    </div>
+    <ul class="hero__trust">
+      <li data-i18n="hero.t1"></li><li data-i18n="hero.t2"></li><li data-i18n="hero.t3"></li><li data-i18n="hero.t4"></li>
+    </ul>
+  </div>
+  <a href="#process" class="hero__scroll"><span class="mouse"></span><span data-i18n="hero.scroll"></span></a>
+</section>
+
+<!-- ============ SCROLL STORY: beads → part ============ -->
+<section class="story" id="process">
+  <div class="story__sticky">
+    <div class="wrap story__in">
+      <div class="story__text">
+        <p class="kicker kicker--light" data-i18n="proc.kicker"></p>
+        <h2 class="h2 h2--light" data-i18n="proc.title"></h2>
+        <ol class="story__steps" id="storySteps">
+          <li><b>01</b><div><h3 data-i18n="proc.s1.t"></h3><p data-i18n="proc.s1.d"></p></div></li>
+          <li><b>02</b><div><h3 data-i18n="proc.s2.t"></h3><p data-i18n="proc.s2.d"></p></div></li>
+          <li><b>03</b><div><h3 data-i18n="proc.s3.t"></h3><p data-i18n="proc.s3.d"></p></div></li>
+          <li><b>04</b><div><h3 data-i18n="proc.s4.t"></h3><p data-i18n="proc.s4.d"></p></div></li>
+        </ol>
+      </div>
+      <div class="story__stage">
+        <canvas id="beadCanvas"></canvas>
+        <div class="story__tag" id="storyTag"><b>~98%</b><span data-i18n="proc.air"></span></div>
+        <div class="story__meter"><span id="storyBar"></span></div>
+        <div class="story__done" id="storyDone"><span data-i18n="proc.done"></span> <a href="#quote" class="btn btn--orange btn--sm" data-i18n="cta.quote"></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap stats__in">
+    <div class="stat"><b data-count="1964" data-plain>1964</b><span data-i18n="stats.year"></span></div>
+    <div class="stat"><b data-count="1500" data-suffix="+">0</b><span data-i18n="stats.clients"></span></div>
+    <div class="stat"><b data-count="250">0</b><span data-i18n="stats.staff"></span></div>
+    <div class="stat"><b data-count="7">0</b><span data-i18n="stats.sites"></span></div>
+    <div class="stat"><b data-count="3">0</b><span data-i18n="stats.countries"></span></div>
+  </div>
+</section>
+
+<!-- ============ FOAMS ============ -->
+<section class="sec" id="foams">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kicker" data-i18n="foams.kicker"></p>
+      <h2 class="h2" data-i18n="foams.title"></h2>
+      <p class="lead" data-i18n="foams.text"></p>
+    </div>
+    <div class="chips" id="propChips"></div>
+    <div class="foams" id="foamGrid"></div>
+
+    <div class="cmp reveal">
+      <h3 class="h3" data-i18n="cmp.title"></h3>
+      <div class="cmp__scroll">
+        <table>
+          <thead><tr><th data-i18n="cmp.prop"></th><th>E-TPU</th><th>EPP</th><th>EPS</th></tr></thead>
+          <tbody id="cmpBody"></tbody>
+        </table>
+      </div>
+      <p class="note" data-i18n="cmp.note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="sec sec--grey" id="industries">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kicker" data-i18n="ind.kicker"></p>
+      <h2 class="h2" data-i18n="ind.title"></h2>
+    </div>
+    <div class="inds" id="indGrid"></div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="sec sec--navy">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kicker kicker--light" data-i18n="why.kicker"></p>
+      <h2 class="h2 h2--light" data-i18n="why.title"></h2>
+    </div>
+    <div class="why">
+      <div class="why__item reveal"><i class="ico" data-ico="check"></i><h3 data-i18n="why.q.t"></h3><p data-i18n="why.q.d"></p></div>
+      <div class="why__item reveal"><i class="ico" data-ico="spark"></i><h3 data-i18n="why.i.t"></h3><p data-i18n="why.i.d"></p></div>
+      <div class="why__item reveal"><i class="ico" data-ico="leaf"></i><h3 data-i18n="why.s.t"></h3><p data-i18n="why.s.d"></p></div>
+      <div class="why__item reveal"><i class="ico" data-ico="tune"></i><h3 data-i18n="why.c.t"></h3><p data-i18n="why.c.d"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STEPS ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kicker" data-i18n="steps.kicker"></p>
+      <h2 class="h2" data-i18n="steps.title"></h2>
+    </div>
+    <ol class="flow">
+      <li class="reveal"><b>1</b><h3 data-i18n="steps.1.t"></h3><p data-i18n="steps.1.d"></p></li>
+      <li class="reveal"><b>2</b><h3 data-i18n="steps.2.t"></h3><p data-i18n="steps.2.d"></p></li>
+      <li class="reveal"><b>3</b><h3 data-i18n="steps.3.t"></h3><p data-i18n="steps.3.d"></p></li>
+      <li class="reveal"><b>4</b><h3 data-i18n="steps.4.t"></h3><p data-i18n="steps.4.d"></p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ QUOTE WIZARD ============ -->
+<section class="sec sec--blue" id="quote">
+  <div class="wrap wrap--narrow">
+    <div class="sec__head sec__head--center">
+      <p class="kicker kicker--light" data-i18n="wiz.kicker"></p>
+      <h2 class="h2 h2--light" data-i18n="wiz.title"></h2>
+      <p class="lead lead--light" data-i18n="wiz.text"></p>
+    </div>
+    <form class="wiz" id="wiz" novalidate>
+      <ol class="wiz__prog" id="wizProg">
+        <li data-i18n="wiz.s1"></li><li data-i18n="wiz.s2"></li><li data-i18n="wiz.s3"></li><li data-i18n="wiz.s4"></li><li data-i18n="wiz.s5"></li>
+      </ol>
+
+      <div class="wiz__step" data-step="0">
+        <h3 class="wiz__q" data-i18n="wiz.q1"></h3>
+        <div class="opts opts--ind" id="wizInd"></div>
+      </div>
+
+      <div class="wiz__step" data-step="1">
+        <h3 class="wiz__q" data-i18n="wiz.q2"></h3>
+        <p class="wiz__h" data-i18n="wiz.q2h"></p>
+        <div class="opts opts--props" id="wizProps"></div>
+      </div>
+
+      <div class="wiz__step" data-step="2">
+        <h3 class="wiz__q" data-i18n="wiz.q3"></h3>
+        <p class="wiz__h" data-i18n="wiz.q3h"></p>
+        <div class="opts opts--foam" id="wizFoam"></div>
+      </div>
+
+      <div class="wiz__step" data-step="3">
+        <h3 class="wiz__q" data-i18n="wiz.q4"></h3>
+        <label class="fld"><span data-i18n="wiz.qty"></span>
+          <select name="qty" id="wizQty">
+            <option value="qty0" data-i18n="wiz.qty0"></option><option value="qty1" data-i18n="wiz.qty1"></option>
+            <option value="qty2" data-i18n="wiz.qty2" selected></option><option value="qty3" data-i18n="wiz.qty3"></option><option value="qty4" data-i18n="wiz.qty4"></option>
+          </select></label>
+        <label class="fld"><span data-i18n="wiz.desc"></span><textarea name="desc" rows="4" data-i18n-ph="wiz.descPh"></textarea></label>
+        <div class="fld"><span data-i18n="wiz.file"></span>
+          <label class="file"><input type="file" name="file" id="wizFile" accept=".pdf,.step,.stp,.dwg,.dxf,.jpg,.jpeg,.png"><b data-i18n="wiz.fileBtn"></b><em id="wizFileName" data-i18n="wiz.fileNone"></em></label>
+        </div>
+      </div>
+
+      <div class="wiz__step" data-step="4">
+        <h3 class="wiz__q" data-i18n="wiz.q5"></h3>
+        <div class="grid2">
+          <label class="fld"><span data-i18n="wiz.name"></span><input name="name" required autocomplete="name"></label>
+          <label class="fld"><span data-i18n="wiz.company"></span><input name="company" autocomplete="organization"></label>
+          <label class="fld"><span data-i18n="wiz.email"></span><input name="email" type="email" required autocomplete="email"></label>
+          <label class="fld"><span data-i18n="wiz.phone"></span><input name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label class="check"><input type="checkbox" name="consent" required><span data-i18n="wiz.consent"></span></label>
+        <div class="sum" id="wizSum"></div>
+      </div>
+
+      <div class="wiz__step wiz__ok" data-step="5">
+        <div class="ok-ico">✓</div>
+        <h3 class="wiz__q" data-i18n="wiz.okT"></h3>
+        <p data-i18n="wiz.okD"></p>
+        <p class="note" data-i18n="mock"></p>
+        <button type="button" class="btn btn--ghost-dark" id="wizAgain" data-i18n="wiz.again"></button>
+      </div>
+
+      <p class="wiz__err" id="wizErr" data-i18n="wiz.req"></p>
+      <div class="wiz__nav" id="wizNav">
+        <button type="button" class="btn btn--line" id="wizBack" data-i18n="wiz.back"></button>
+        <button type="button" class="btn btn--orange" id="wizNext" data-i18n="wiz.next"></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="about__img reveal"><img src="img/about.jpg" alt="Schaumaplast" loading="lazy"><div class="badge60"><b>60</b><span>lat · years · Jahre</span></div></div>
+    <div class="about__txt reveal">
+      <p class="kicker" data-i18n="about.kicker"></p>
+      <h2 class="h2" data-i18n="about.title"></h2>
+      <p data-i18n="about.text"></p>
+      <p class="about__thermo" data-i18n="about.thermo"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec sec--grey" id="contact">
+  <div class="wrap contact">
+    <div class="contact__info reveal">
+      <p class="kicker" data-i18n="contact.kicker"></p>
+      <h2 class="h2" data-i18n="contact.title"></h2>
+      <dl>
+        <dt data-i18n="contact.addr"></dt><dd>Schaumaplast Polska Sp. z o.o.<br>ul. Dąbrowskiego 180/194<br>93-231 Łódź</dd>
+        <dt data-i18n="contact.phone"></dt><dd><a href="tel:+48426830843">+48 42 683 08 43</a></dd>
+        <dt data-i18n="contact.mail"></dt><dd><a href="mailto:biuro@schaumaplast.pl">biuro@schaumaplast.pl</a></dd>
+      </dl>
+      <a href="#quote" class="btn btn--orange" data-i18n="cta.quote"></a>
+    </div>
+    <div class="contact__map reveal">
+      <iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Schaumaplast+Polska,+D%C4%85browskiego+180,+%C5%81%C3%B3d%C5%BA&z=14&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <div><img src="img/logo-white.png" alt="Schaumaplast Group" class="ftr__logo"><p data-i18n="foot.text"></p></div>
+    <div><h4 data-i18n="nav.foams"></h4><ul id="ftrFoams"></ul></div>
+    <div><h4 data-i18n="nav.industries"></h4><ul id="ftrInds"></ul></div>
+    <div><h4 data-i18n="foot.b2b"></h4><ul><li><a href="https://www.europages.pl" target="_blank" rel="noopener">Europages</a></li><li><a href="https://www.wlw.de/de/firma/schaumaplast-gmbh-co-kg-331470" target="_blank" rel="noopener">WLW</a></li><li><a href="https://www.linkedin.com/company/schaumaplast/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="wrap ftr__bot"><span>© 2026 Grupa Schaumaplast</span><a href="https://schaumaplast.com/pl/polityka-prywatnosci/" data-i18n="foot.privacy"></a></div>
+</footer>
+
+<!-- mobile sticky CTA -->
+<div class="mbar"><a href="tel:+48426830843" class="btn btn--line-w" data-i18n="cta.call"></a><a href="#quote" class="btn btn--orange" data-i18n="cta.quote"></a></div>
+
+<!-- foam drawer -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__bg" data-close></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true">
+    <button class="drawer__x" data-close aria-label="Close">×</button>
+    <div id="drawerBody"></div>
+  </aside>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="js/story3d.js"></script>
+</body>
+</html>
